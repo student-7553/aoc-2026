@@ -233,7 +233,7 @@ int main(void) {
     findMidPoints(distanceMapped, 10000, &secondMidPoints);
 
     int centre = findCommonPoint(&midPoints, &secondMidPoints);
-    printf("centre:%d\n", centre);
+    printf("mayve_centre:%d\n", centre);
 
     //
     //  findDistanceCorner(IntVec **mainEntries, int count, int cornerIndex)
